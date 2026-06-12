@@ -13,12 +13,12 @@ android {
             enableV3Signing true
             enableV4Signing true
         }
-        release {
-            storeFile file('D:\\halo.jks')
-            storePassword 'Qinsansui233...'
-            keyAlias 'wusui'
-            keyPassword 'Qinsansui233...'
-        }
+//        release {
+//            storeFile file('D:\\halo.jks')
+//            storePassword 'Qinsansui233...'
+//            keyAlias 'wusui'
+//            keyPassword 'Qinsansui233...'
+//        }
 //        debug {
 //            storeFile file('D:\\yu.jks')
 //            storePassword 'Qinsansui233...'
@@ -63,7 +63,7 @@ android {
             debuggable false
             jniDebuggable false
             renderscriptDebuggable false
-            signingConfig signingConfigs.release
+//            signingConfig signingConfigs.release
             zipAlignEnabled true     //Zipalign优化
             shrinkResources true    // 移除无用的resource文件
             applicationVariants.configureEach { variant ->
